@@ -1,4 +1,4 @@
-const myArray: number[] = [1,2,3,4,5,6,7];
+const myArray: number[] = [1, 2, 3, 4, 5, 6, 7];
 //const myArray: (number| string)[] = [1,2,3,4,5,6,7]; // array con diferentes valores solo usar en casos especiales
 
 myArray.push(8);

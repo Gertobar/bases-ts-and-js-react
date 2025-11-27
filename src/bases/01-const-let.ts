@@ -7,4 +7,4 @@ diceNumber = 3;
 const containsLetterT = lastName.includes('t');
 
 console.log(firstName, lastName);
-console.log({containsLetterT}, diceNumber)
+console.log({ containsLetterT }, diceNumber)

@@ -1,7 +1,7 @@
 interface Person {
     firstName: string;
     lastName: string;
-    age:number;
+    age: number;
     address: Address;
 }
 
@@ -11,13 +11,13 @@ interface Address {
 }
 
 const ironMan: Person = {
-firstName: 'Tony',
-lastName: 'Stark',
-age: 45,
-address:{
-    postalCode: '010101',
-    city: 'cuenca'
-}
+    firstName: 'Tony',
+    lastName: 'Stark',
+    age: 45,
+    address: {
+        postalCode: '010101',
+        city: 'cuenca'
+    }
 }
 
 // const hulk: Person = {

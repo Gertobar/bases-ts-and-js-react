@@ -1,4 +1,4 @@
-function greet(name: string): string{
+function greet(name: string): string {
     return `hola ${name}`
 }
 
@@ -23,18 +23,18 @@ function getUser(): User {
     }
 };
 
-const getUser2 = () =>  ({
-        uid: 'FGH-456',
-        username: 'Perrito23',
+const getUser2 = () => ({
+    uid: 'FGH-456',
+    username: 'Perrito23',
 
-    });
+});
 
 const user = getUser();
 const user2 = getUser2();
 
 console.log(user, user2);
 
-const myNumbers: number[] = [1,2,3,4,5,6,7];
+const myNumbers: number[] = [1, 2, 3, 4, 5, 6, 7];
 
 // myNumbers.forEach(
 //     function (value) {
@@ -42,8 +42,8 @@ const myNumbers: number[] = [1,2,3,4,5,6,7];
 //     } // funcion tradicional.
 // )
 myNumbers.forEach((value) => {
-        console.log({value});
-    }
+    console.log({ value });
+}
 );
 
 myNumbers.forEach(console.log);
